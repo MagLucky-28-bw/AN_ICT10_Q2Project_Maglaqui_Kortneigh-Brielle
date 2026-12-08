@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Element Checker | Student Showcase</title>
+    <link rel="stylesheet" href="https://pyscript.net/releases/2025.2.2/core.css">
+    <script type="module" src="https://pyscript.net/releases/2025.2.2/core.js"></script>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- The same navigation appears on all four pages. -->
+    <header>
+        <div class="header-content">
+            <a class="site-name" href="index.html">Student Showcase 2026</a>
+            <p>ICT 10 | Second Quarter</p>
+        </div>
+    </header>
+    <nav aria-label="Main navigation">
+        <div class="nav-links">
+            <a href="index.html">Home</a>
+            <a href="element.html" class="active" aria-current="page">Element Checker</a>
+            <a href="clubs.html">School Club Members</a>
+            <a href="creator.html">Meet the Creator</a>
+        </div>
+    </nav>
+
+    <main>
+        <section class="card">
+            <p class="activity">Skills Test</p>
+            <h1>Element Checker</h1>
+            <p class="intro">Enter the chemical symbol of a non-metal element to see its name, atomic number and atomic mass.</p>
+            <form id="element-form">
+                <label for="element-symbol">Element Symbol</label>
+                <input type="text" id="element-symbol" placeholder="e.g. O, He or Cl"
+                       maxlength="3" autocomplete="off" required>
+                <button type="submit" id="check-button" disabled>Check Element</button>
+            </form>
+            <p class="loading" id="loading" role="status">Loading Python...</p>
+
+            <div class="result">
+                <h2>Element Information</h2>
+                <dl class="element-details" aria-live="polite">
+                    <dt>Symbol</dt><dd id="symbol-result">-</dd>
+                    <dt>Element Name</dt><dd id="name-result">-</dd>
+                    <dt>Atomic Number</dt><dd id="number-result">-</dd>
+                    <dt>Atomic Mass (u)</dt><dd id="mass-result">-</dd>
+                </dl>
+            </div>
+        </section>
+        <footer>Kortneigh-Brielle Maglaqui | ICT 10</footer>
+    </main>
+
+    <!-- This Python file handles the activity on this page. -->
+    <script type="py" src="./element.py"></script>
+</body>
+</html>

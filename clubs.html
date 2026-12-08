@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>School Club Members | Student Showcase</title>
+    <link rel="stylesheet" href="https://pyscript.net/releases/2025.2.2/core.css">
+    <script type="module" src="https://pyscript.net/releases/2025.2.2/core.js"></script>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- The same navigation appears on all four pages. -->
+    <header>
+        <div class="header-content">
+            <a class="site-name" href="index.html">Student Showcase 2026</a>
+            <p>ICT 10 | Second Quarter</p>
+        </div>
+    </header>
+    <nav aria-label="Main navigation">
+        <div class="nav-links">
+            <a href="index.html">Home</a>
+            <a href="element.html">Element Checker</a>
+            <a href="clubs.html" class="active" aria-current="page">School Club Members</a>
+            <a href="creator.html">Meet the Creator</a>
+        </div>
+    </nav>
+
+    <main>
+        <section class="card">
+            <p class="activity">Drill 2</p>
+            <h1>School Club Members</h1>
+            <p class="intro">Enter a new member to combine the club members from Grades 7, 8, 9 and 10 using Python set operators.</p>
+            <form id="club-form">
+                <label for="firstName">First Name</label>
+                <input type="text" id="firstName" placeholder="First name" required>
+
+                <label for="lastName">Last Name</label>
+                <input type="text" id="lastName" placeholder="Last name" required>
+
+                <button type="submit" id="check-button" disabled>Submit</button>
+            </form>
+            <p class="loading" id="loading" role="status">Loading Python...</p>
+
+            <div class="result">
+                <h2>Club Roster</h2>
+                <p id="output1" class="result-text" role="status">The combined list of club members will appear here.</p>
+            </div>
+        </section>
+        <footer>Kortneigh-Brielle Maglaqui | ICT 10</footer>
+    </main>
+
+    <!-- This Python file handles the activity on this page. -->
+    <script type="py" src="./clubs.py"></script>
+</body>
+</html>

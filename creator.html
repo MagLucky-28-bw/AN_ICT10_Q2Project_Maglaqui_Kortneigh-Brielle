@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Meet the Creator | Student Showcase</title>
+    <link rel="stylesheet" href="https://pyscript.net/releases/2025.2.2/core.css">
+    <script type="module" src="https://pyscript.net/releases/2025.2.2/core.js"></script>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- The same navigation appears on all four pages. -->
+    <header>
+        <div class="header-content">
+            <a class="site-name" href="index.html">Student Showcase 2026</a>
+            <p>ICT 10 | Second Quarter</p>
+        </div>
+    </header>
+    <nav aria-label="Main navigation">
+        <div class="nav-links">
+            <a href="index.html">Home</a>
+            <a href="element.html">Element Checker</a>
+            <a href="clubs.html">School Club Members</a>
+            <a href="creator.html" class="active" aria-current="page">Meet the Creator</a>
+        </div>
+    </nav>
+
+    <main>
+        <section class="card">
+            <p class="activity">Project</p>
+            <h1>Meet the Creator</h1>
+            <p class="intro">Get to know the student behind this website.</p>
+            <div class="profile">
+                <div class="initials" aria-hidden="true">KM</div>
+                <h2>Kortneigh-Brielle Maglaqui</h2>
+                <p>Grade 10 Student</p>
+            </div>
+
+            <div id="output" class="about-info" aria-live="polite">
+                <p>Loading my information...</p>
+            </div>
+            <div class="result">
+                <h2>About My Project</h2>
+                <p>This website showcases my ICT activities for the second quarter.
+                    It uses Python, PyScript, HTML and CSS to display information
+                    and work with lists, dictionaries and sets.</p>
+            </div>
+        </section>
+        <footer>Kortneigh-Brielle Maglaqui | ICT 10</footer>
+    </main>
+
+    <!-- This Python file handles the activity on this page. -->
+    <script type="py" src="./creator.py"></script>
+</body>
+</html>
